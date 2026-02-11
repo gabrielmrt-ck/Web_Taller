@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Talleres Méndez Matelo - Panel de Correos</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="descarga (2).png" type="image/x-icon">
+</head>
+<body>
+
+  <!-- Banner -->
+  <header class="banner">
+    <p>Talleres Méndez Matelo - Servicio • Calidad • Confianza</p>
+  </header>
+
+  <!-- Panel  -->
+  <div class="panel">
+    <h2>Registrar Correo</h2>
+    <input id="email" type="email" placeholder="Correo electrónico">
+    <button onclick="guardar()">Guardar</button>
+    <p id="msg"></p>
+
+    <hr>
+
+    <h2>Enviar Correo a los clientes</h2>
+    <input id="asunto" placeholder="Asunto"><br><br>
+    <textarea id="mensaje" placeholder="Escribe tu mensaje aquí..."></textarea><br><br>
+    <button onclick="enviar()">Enviar Correos</button>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; Talleres Méndez Matelo. </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

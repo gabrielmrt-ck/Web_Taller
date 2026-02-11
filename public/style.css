@@ -1,0 +1,105 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: "Segoe UI", sans-serif; }
+
+
+body {
+  min-height: 100vh;
+  background-image: url("descarga (2).png"); 
+  background-position:  center; 
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: 700px auto; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #000000;
+}
+
+
+.banner {
+  width: 100%;
+  background: linear-gradient(90deg, #ebdcdc, #b31111, #ff3300);
+  overflow: hidden;
+  padding: 15px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.banner p {
+  white-space: nowrap;
+  font-weight: bold;
+  font-size: 20px;
+  color: #ffffff;
+  animation: mover 8s linear infinite;
+}
+
+@keyframes mover {
+  from { transform: translateX(100%); }
+  to { transform: translateX(-100%); }
+}
+
+/* Panel central */
+.panel {
+  margin-top: 30px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 35px 30px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+  text-align: center;
+}
+
+/* Títulos */
+h2 { font-size: 22px; margin-bottom: 15px; }
+
+/* Separador */
+hr {
+  border: none;
+  height: 1px;
+  background: rgba(255,255,255,0.3);
+  margin: 25px 0;
+}
+
+/* Inputs y textarea */
+input, textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+textarea { resize: none; height: 90px; }
+
+/* Botones */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(to right,#ff0000,#ff0000);
+  color: rgb(0, 0, 0);
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+/* Mensaje */
+#msg { text-align: center; margin-top: 10px; font-size: 14px; min-height: 18px; }
+
+/* Footer */
+footer {
+  margin-top: 50px;
+  text-align: center;
+  font-size: 13px;
+  color: rgba(0, 0, 0, 0.7);
+}
